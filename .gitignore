@@ -1,0 +1,10 @@
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local build / temporary files
+node_modules/
+.netlify/
+*.log

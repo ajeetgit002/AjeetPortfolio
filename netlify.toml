@@ -1,0 +1,35 @@
+# ==============================================================================
+# Netlify Configuration File - Ajeet Yadav Portfolio
+# ==============================================================================
+
+[build]
+  # The directory to publish (root directory containing index.html)
+  publish = "."
+
+# Security & Performance Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# Long-term Caching for Static Assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Ensure Freshness for Root HTML
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Single Page Redirection Rule (Fallback to index.html)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

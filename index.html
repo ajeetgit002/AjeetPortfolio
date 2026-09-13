@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajeet Yadav | QA Automation Engineer | Selenium • Playwright • Java • TypeScript • API Testing</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Portfolio of Ajeet Yadav, QA Automation Engineer with 3.8+ years of experience specializing in Playwright, Selenium, Java, TypeScript, REST API Testing, and SQL. Reduced manual regression effort by 30%.">
+  <meta name="keywords" content="Ajeet Yadav, QA Automation Engineer, Playwright, Selenium WebDriver, TypeScript, Java, API Testing, Postman, SQL, TestNG, Cucumber BDD, Azure DevOps, Healthcare QA, CRM Testing, Noida">
+  <meta name="author" content="Ajeet Yadav">
+  
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Ajeet Yadav | QA Automation Engineer Portfolio">
+  <meta property="og:description" content="3.8+ Years experience building robust QA Automation Frameworks with Playwright, Selenium, Java, TypeScript, and REST APIs.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/qa-hero.jpg">
+  
+  <!-- Google Fonts: Outfit, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+  
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2300f2fe'/><text x='50' y='68' font-size='55' font-weight='900' font-family='monospace' fill='%23090e1a' text-anchor='middle'>AY</text></svg>">
+</head>
+<body>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-3" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       Site Header & Navigation
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Ajeet Yadav Portfolio Home">
+        <span class="brand-badge">AY</span>
+        <span class="brand-title">
+          <span class="brand-name">Ajeet Yadav</span>
+          <span class="brand-role">QA Automation Engineer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#framework" class="nav-link">Architecture</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark/Light Theme Switcher -->
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Switch Theme" title="Toggle Light/Dark Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Download / Print CV -->
+        <button id="printResumeBtn" class="btn btn-secondary btn-sm" title="Print or Save PDF Resume">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Resume PDF</span>
+        </button>
+
+        <!-- Get In Touch CTA -->
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Connect</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== -->
+  <section id="hero" class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="badge badge-status">
+            <span class="pulse-dot"></span>
+            <span>Available for QA Automation Roles • Noida, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Ajeet Yadav</span>
+          </h1>
+
+          <div class="hero-role-tag">
+            <span>QA Automation Engineer</span>
+            <span style="color: var(--text-muted);">|</span>
+            <span style="font-size: 1rem; color: var(--accent-emerald);">3.8+ Years Experience</span>
+          </div>
+
+          <p class="hero-desc">
+            Specializing in architecting end-to-end test automation frameworks using 
+            <strong>Playwright (TypeScript)</strong> and <strong>Selenium WebDriver (Java)</strong>. 
+            Proven track record of reducing manual regression effort by <strong>30%</strong> across 
+            mission-critical Healthcare, CRM, and ITSM platforms.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#experience" class="btn btn-primary">
+              <span>View Experience & Work</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+            <a href="#skills" class="btn btn-secondary">
+              <span>Tech Stack</span>
+            </a>
+            <a href="#contact" class="btn btn-emerald">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+
+          <!-- Impact Metrics Row -->
+          <div class="metrics-row">
+            <div class="metric-item">
+              <span class="metric-val">3.8+</span>
+              <span class="metric-lbl">Years Exp</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">30%</span>
+              <span class="metric-lbl">Regression Cut</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">5+</span>
+              <span class="metric-lbl">Platforms Tested</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-val">100%</span>
+              <span class="metric-lbl">RBAC Verified</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Live Interactive QA Test Console -->
+        <div class="hero-visual-card">
+          <!-- Top Tech Banner -->
+          <div class="hero-banner-thumb">
+            <img src="assets/images/qa-hero.jpg" alt="QA Automation Architecture" class="hero-banner-img" loading="eager">
+            <div class="hero-banner-overlay">
+              <span class="hero-banner-badge">⚡ Playwright & Selenium Test Runner</span>
+            </div>
+          </div>
+
+          <!-- Terminal Widget -->
+          <div class="terminal-widget">
+            <div class="terminal-header">
+              <div class="terminal-controls">
+                <span class="term-btn term-btn-red"></span>
+                <span class="term-btn term-btn-yellow"></span>
+                <span class="term-btn term-btn-green"></span>
+              </div>
+              <div class="terminal-title">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+                <span>qa-automation@terminal: ~</span>
+              </div>
+            </div>
+
+            <!-- Suite Selector Tabs -->
+            <div class="terminal-suite-selector">
+              <button class="suite-tab active" data-suite="playwright">Care Impact (Playwright)</button>
+              <button class="suite-tab" data-suite="api">REST API & SQL (Billing)</button>
+              <button class="suite-tab" data-suite="selenium">CatalyzeSphere (Selenium)</button>
+            </div>
+
+            <!-- Terminal Output Body -->
+            <div class="terminal-body" id="terminalBody">
+              <!-- Logs injected by terminal.js -->
+            </div>
+
+            <!-- Terminal Footer Controls -->
+            <div class="terminal-footer">
+              <div class="test-progress-bar">
+                <div class="test-progress-fill" id="testProgressFill"></div>
+              </div>
+              <button id="terminalRunBtn" class="terminal-action-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span>Run Test Suite</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About Section
+       ========================================================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          Profile Summary
+        </span>
+        <h2 class="section-title">Quality Engineering Driven by Precision</h2>
+        <p class="section-subtitle">
+          Bridging development, business requirements, and high-coverage automation testing.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I am a qualified QA professional with <strong>3.8+ years of dedicated experience</strong> in Manual and Automation Testing within the IT industry.
+          </p>
+          <p>
+            My journey spans complex platforms across <strong>Healthcare (RPM, CCM, RTM)</strong>, <strong>CRM</strong>, <strong>ITSM</strong>, <strong>Employee Monitoring</strong>, and <strong>Field Service Management</strong>. I specialize in designing scalable automation frameworks using <strong>Page Object Model (POM)</strong>, Data-Driven, and Hybrid methodologies in both Java and TypeScript.
+          </p>
+          <p>
+            Beyond automation scripts, I excel in <strong>REST API testing with Postman</strong> and rigorous backend data validation using <strong>SQL (MySQL & SQL Server)</strong>, verifying critical business rules, role-based permissions, and financial data integrity.
+          </p>
+
+          <div class="highlights-list">
+            <div class="highlight-item">
+              <div class="highlight-icon">⚡</div>
+              <div>
+                <div class="highlight-title">30% Regression Time Reduction</div>
+                <div class="highlight-desc">Established standard test processes and automated test suites that cut repetitive manual regression effort by nearly a third.</div>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon">🛡️</div>
+              <div>
+                <div class="highlight-title">5-Role RBAC & High-Risk Healthcare Coverage</div>
+                <div class="highlight-desc">Engineered permission testing across Admin, Provider, Practice Admin, HCP, and Patient roles, catching security defects before release.</div>
+              </div>
+            </div>
+
+            <div class="highlight-item">
+              <div class="highlight-icon">🔄</div>
+              <div>
+                <div class="highlight-title">Agile Scrum, STLC & Defect Triage</div>
+                <div class="highlight-desc">Hands-on experience in test planning, Azure DevOps / Jira tracking, root-cause defect analysis, and cross-functional release sign-offs.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-cards-column">
+          <div class="stat-card">
+            <div class="stat-icon">💻</div>
+            <div class="stat-number">Playwright & Selenium</div>
+            <div class="stat-label">Core Automation Engines</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">🔗</div>
+            <div class="stat-number">REST API & Postman</div>
+            <div class="stat-label">API Automation & Validation</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">🗄️</div>
+            <div class="stat-number">SQL & Database</div>
+            <div class="stat-label">Data Consistency & Integrity</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">🚀</div>
+            <div class="stat-number">Azure DevOps & Jenkins</div>
+            <div class="stat-label">CI/CD & STLC Management</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Skills Matrix Section
+       ========================================================================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          Technical Competencies
+        </span>
+        <h2 class="section-title">My Skills & Automation Stack</h2>
+        <p class="section-subtitle">
+          Comprehensive tooling across UI automation, API validation, database checks, and CI/CD pipelines.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="skills-filter-nav">
+        <button class="filter-btn active" data-filter="all">All Skills</button>
+        <button class="filter-btn" data-filter="automation">Automation Tools</button>
+        <button class="filter-btn" data-filter="frameworks">Frameworks & Architecture</button>
+        <button class="filter-btn" data-filter="api-db">API & Database</button>
+        <button class="filter-btn" data-filter="devops">CI/CD & Tools</button>
+        <button class="filter-btn" data-filter="methodology">Methodologies</button>
+      </div>
+
+      <!-- Skills Cards Grid -->
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Automation Engines -->
+        <div class="skill-category-card" data-category="automation">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">🤖</div>
+            <h3 class="cat-title">Automation Tools</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Playwright (TypeScript)</span>
+            <span class="skill-tag featured">Selenium WebDriver (Java)</span>
+            <span class="skill-tag">Appium (Mobile)</span>
+            <span class="skill-tag">Browser Automation</span>
+            <span class="skill-tag">Headless Execution</span>
+          </div>
+        </div>
+
+        <!-- Frameworks & Design Patterns -->
+        <div class="skill-category-card" data-category="frameworks">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">📐</div>
+            <h3 class="cat-title">Frameworks & Design</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Page Object Model (POM)</span>
+            <span class="skill-tag featured">Hybrid Framework</span>
+            <span class="skill-tag">Data-Driven Framework</span>
+            <span class="skill-tag">TestNG</span>
+            <span class="skill-tag">Cucumber (BDD)</span>
+            <span class="skill-tag">Assertions & Listeners</span>
+          </div>
+        </div>
+
+        <!-- API Testing & Backend -->
+        <div class="skill-category-card" data-category="api-db">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">🔌</div>
+            <h3 class="cat-title">API Testing</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">REST API Testing</span>
+            <span class="skill-tag featured">Postman</span>
+            <span class="skill-tag">API Automation</span>
+            <span class="skill-tag">JSON Schema Validation</span>
+            <span class="skill-tag">HTTP Status & Payload Checks</span>
+            <span class="skill-tag">Token & Auth Headers</span>
+          </div>
+        </div>
+
+        <!-- Database Testing & SQL -->
+        <div class="skill-category-card" data-category="api-db">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">🗄️</div>
+            <h3 class="cat-title">Database Testing</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">SQL Queries</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">Data Integrity Checks</span>
+            <span class="skill-tag">Billing Reconciliation</span>
+            <span class="skill-tag">RBAC Table Queries</span>
+          </div>
+        </div>
+
+        <!-- CI/CD & Build Tools -->
+        <div class="skill-category-card" data-category="devops">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">⚙️</div>
+            <h3 class="cat-title">CI/CD & DevOps</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Azure DevOps</span>
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Maven</span>
+            <span class="skill-tag">Extent Reports</span>
+            <span class="skill-tag">Jira</span>
+          </div>
+        </div>
+
+        <!-- Performance & Types -->
+        <div class="skill-category-card" data-category="methodology">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">🧪</div>
+            <h3 class="cat-title">Testing Types</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Functional Testing</span>
+            <span class="skill-tag featured">Regression Testing</span>
+            <span class="skill-tag">Integration Testing</span>
+            <span class="skill-tag">Smoke & Sanity Testing</span>
+            <span class="skill-tag">UAT (User Acceptance)</span>
+            <span class="skill-tag">Apache JMeter</span>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="skill-category-card" data-category="automation">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">💻</div>
+            <h3 class="cat-title">Programming Languages</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Java</span>
+            <span class="skill-tag featured">TypeScript</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">JSON / XML</span>
+          </div>
+        </div>
+
+        <!-- Methodologies & Process -->
+        <div class="skill-category-card" data-category="methodology">
+          <div class="skill-cat-header">
+            <div class="cat-icon-badge">📋</div>
+            <h3 class="cat-title">QA Methodologies</h3>
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-tag featured">Agile Scrum Delivery</span>
+            <span class="skill-tag featured">Software Testing Life Cycle (STLC)</span>
+            <span class="skill-tag">Test Planning & Scheduling</span>
+            <span class="skill-tag">Defect Triage & Reporting</span>
+            <span class="skill-tag">Root-Cause Analysis (RCA)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Work Experience & Enterprise Projects
+       ========================================================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+          Career Milestones
+        </span>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-subtitle">
+          Delivering production-grade QA automation across enterprise software applications.
+        </p>
+      </div>
+
+      <div class="timeline-wrapper">
+        <!-- Role 1: IN2IT Technologies -->
+        <div class="timeline-node">
+          <div class="timeline-marker">
+            <span>01</span>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="role-info">
+                <h3 class="job-role">Associate Test Engineer</h3>
+                <div class="company-name">
+                  <span>IN2IT Technologies Pvt. Ltd.</span>
+                  <span style="color: var(--text-muted);">•</span>
+                  <span style="font-size: 0.9rem; color: var(--text-secondary);">Noida, India</span>
+                </div>
+              </div>
+              <div class="period-badge current">Aug 2024 – Present</div>
+            </div>
+
+            <div class="tech-stack-row">
+              <span class="tech-badge">Playwright</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Postman</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">Azure DevOps</span>
+              <span class="tech-badge">Agile Scrum</span>
+            </div>
+
+            <!-- Project Subcards within Role 1 -->
+            <div class="project-subcards">
+              <!-- Project 1.1: Care Impact Portal -->
+              <div class="project-box">
+                <div class="project-box-header">
+                  <div class="project-title-wrap">
+                    <span class="project-domain-tag">Healthcare (RPM, CCM, RTM)</span>
+                    <h4 class="project-name">Care Impact Portal — Remote Patient Monitoring Platform</h4>
+                  </div>
+                </div>
+                <div class="project-bullet-list">
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Built and maintained <strong>Playwright + TypeScript</strong> automation suites covering patient management, alerts, tasks, notifications, and reporting modules, ensuring dependable coverage of critical healthcare workflows relied upon daily by clinical staff.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Engineered comprehensive <strong>Role-Based Access Control (RBAC)</strong> test coverage across five distinct user roles — <em>Admin, Provider, Practice Admin, HCP, and Patient</em> — eliminating repetitive manual verification and preventing permission leaks.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Executed <strong>REST API testing with Postman</strong> and backend <strong>SQL validation</strong> to guarantee data integrity across CPT billing codes (99453, 99454, 99457) and patient records, eliminating the risk of billing discrepancies in production.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Authored and tracked test cases and defects in <strong>Azure DevOps</strong> across functional, regression, integration, and UAT cycles, collaborating with developers and BAs to triage and confirm fixes.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Actively drove sprint planning and defect triage meetings, prioritizing test coverage around high-risk clinical workflows including vital threshold alerting and chronic-care tracking.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 1.2: ProWatch -->
+              <div class="project-box">
+                <div class="project-box-header">
+                  <div class="project-title-wrap">
+                    <span class="project-domain-tag" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8; border-color: rgba(56, 189, 248, 0.3);">Employee Productivity</span>
+                    <h4 class="project-name">ProWatch — Employee Monitoring & Productivity Tracking Platform</h4>
+                  </div>
+                </div>
+                <div class="project-bullet-list">
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Developed robust test scripts for employee activity tracking, productivity score calculations, and time-recording workflows, ensuring precision in metrics used for leadership reporting.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Built dashboard, KPI, and analytics accuracy checks validating that aggregated metrics matched underlying activity logs, with RBAC checks across multi-tier user permission levels.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 1.3: CATS-ITSM -->
+              <div class="project-box">
+                <div class="project-box-header">
+                  <div class="project-title-wrap">
+                    <span class="project-domain-tag" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border-color: rgba(16, 185, 129, 0.3);">Enterprise ITSM</span>
+                    <h4 class="project-name">CATS-ITSM — IT Service Management Platform</h4>
+                  </div>
+                </div>
+                <div class="project-bullet-list">
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Delivered automated test coverage across Incident, Service Request, Change, Problem, and Asset Management modules using Playwright and Selenium.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Verified SLA tracking, approval workflows, and automated notifications via API and database checks; validated escalation and SLA-breach logic against enterprise business rules.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 1.4: CATS-FSM -->
+              <div class="project-box">
+                <div class="project-box-header">
+                  <div class="project-title-wrap">
+                    <span class="project-domain-tag" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border-color: rgba(245, 158, 11, 0.3);">Field Service</span>
+                    <h4 class="project-name">CATS-FSM — Field Service Management Platform</h4>
+                  </div>
+                </div>
+                <div class="project-bullet-list">
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Streamlined regression testing for work order management, technician scheduling, and service lifecycle status-transition workflows, combining automated UI runs with API & backend SQL validation.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Validated scheduling conflict handling and status-transition rules across technician dispatch workflows to prevent double-booking and state inconsistencies.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2: iBrandizer Infotech -->
+        <div class="timeline-node">
+          <div class="timeline-marker">
+            <span>02</span>
+          </div>
+
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="role-info">
+                <h3 class="job-role">QA Test Engineer</h3>
+                <div class="company-name">
+                  <span>iBrandizer Infotech Pvt. Ltd.</span>
+                  <span style="color: var(--text-muted);">•</span>
+                  <span style="font-size: 0.9rem; color: var(--text-secondary);">India</span>
+                </div>
+              </div>
+              <div class="period-badge">Nov 2022 – Jul 2024</div>
+            </div>
+
+            <div class="tech-stack-row">
+              <span class="tech-badge">Selenium WebDriver</span>
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">TestNG</span>
+              <span class="tech-badge">Maven</span>
+              <span class="tech-badge">Postman</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">Extent Reports</span>
+            </div>
+
+            <div class="project-subcards">
+              <!-- Project 2.1: CatalyzeSphere CRM -->
+              <div class="project-box">
+                <div class="project-box-header">
+                  <div class="project-title-wrap">
+                    <span class="project-domain-tag">Sales & CRM</span>
+                    <h4 class="project-name">CatalyzeSphere CRM — Sales Pipeline & Customer Communication Platform</h4>
+                  </div>
+                </div>
+                <div class="project-bullet-list">
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Built an end-to-end <strong>Selenium WebDriver + Java + TestNG</strong> automation suite from scratch using <strong>Page Object Model (POM)</strong> and a <strong>Hybrid framework</strong>, covering Lead Management, Customer Management, Opportunity Tracking, and Sales Pipeline modules.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span><strong>Reduced manual regression effort by 30%</strong> by converting recurring regression cycles into automated suites integrated with <strong>Maven</strong> and <strong>Extent Reports</strong>, providing stakeholders clear, shareable test-run visibility ahead of every production release.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Performed thorough <strong>REST API testing using Postman</strong> and validated application state via SQL queries to confirm absolute consistency between the UI, API layer, and backend database.</span>
+                  </div>
+                  <div class="project-bullet-item">
+                    <span class="bullet-check">✓</span>
+                    <span>Contributed to peer code reviews of automation scripts, conducted root-cause defect analysis (RCA) for production incidents, and assisted sprint-level test strategy in an Agile Scrum environment.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Framework Architecture Blueprint Showcase
+       ========================================================================== -->
+  <section id="framework" class="framework-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          Architecture Blueprint
+        </span>
+        <h2 class="section-title">Automation Framework Design</h2>
+        <p class="section-subtitle">
+          How I design and implement enterprise Page Object Model & Hybrid test architectures.
+        </p>
+      </div>
+
+      <div class="arch-flow-diagram">
+        <!-- Step 1 -->
+        <div class="arch-step-card">
+          <div class="arch-num">01</div>
+          <h3 class="arch-title">Test Layer</h3>
+          <p class="arch-desc">
+            Test specs written in TypeScript (Playwright) or Java (TestNG / BDD Cucumber). Clean assertion steps decoupled from DOM selectors.
+          </p>
+          <div class="arch-tech-tags">
+            <span class="arch-tag">Playwright Specs</span>
+            <span class="arch-tag">TestNG XML</span>
+            <span class="arch-tag">Cucumber BDD</span>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="arch-step-card">
+          <div class="arch-num">02</div>
+          <h3 class="arch-title">Page Object Layer</h3>
+          <p class="arch-desc">
+            Encapsulated web elements and reusable business actions. Changes to UI locators only require updating a single page class.
+          </p>
+          <div class="arch-tech-tags">
+            <span class="arch-tag">POM Pattern</span>
+            <span class="arch-tag">Locators</span>
+            <span class="arch-tag">Component Objects</span>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="arch-step-card">
+          <div class="arch-num">03</div>
+          <h3 class="arch-title">Core Drivers & Engine</h3>
+          <p class="arch-desc">
+            Browser factory for cross-browser execution (Chromium, Firefox, WebKit), dynamic wait helpers, and automatic screenshots on failure.
+          </p>
+          <div class="arch-tech-tags">
+            <span class="arch-tag">Browser Factory</span>
+            <span class="arch-tag">Dynamic Waits</span>
+            <span class="arch-tag">Failure Listeners</span>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="arch-step-card">
+          <div class="arch-num">04</div>
+          <h3 class="arch-title">Data & Backend</h3>
+          <p class="arch-desc">
+            Externalized test data via Excel/JSON, coupled with direct SQL queries and Postman collections to validate DB records against UI actions.
+          </p>
+          <div class="arch-tech-tags">
+            <span class="arch-tag">SQL DB Connector</span>
+            <span class="arch-tag">Postman APIs</span>
+            <span class="arch-tag">JSON / Excel Data</span>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="arch-step-card">
+          <div class="arch-num">05</div>
+          <h3 class="arch-title">Reporting & CI/CD</h3>
+          <p class="arch-desc">
+            Automated pipeline triggers on pull requests with rich interactive HTML test run artifacts and defect dashboards for stakeholders.
+          </p>
+          <div class="arch-tech-tags">
+            <span class="arch-tag">Azure DevOps</span>
+            <span class="arch-tag">Jenkins</span>
+            <span class="arch-tag">Extent Reports</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Education & Core Strengths
+       ========================================================================== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+          Credentials & Delivery
+        </span>
+        <h2 class="section-title">Education & QA Delivery</h2>
+        <p class="section-subtitle">
+          Academic foundation and structured engineering discipline.
+        </p>
+      </div>
+
+      <div class="edu-method-grid">
+        <!-- Education Card -->
+        <div class="info-card">
+          <div class="info-card-header">
+            <div class="cat-icon-badge" style="background: rgba(139, 92, 246, 0.15); color: #c084fc;">🎓</div>
+            <h3 class="info-card-title">Academic Background</h3>
+          </div>
+          <div>
+            <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary);">Bachelor of Arts</h4>
+            <div style="font-size: 0.95rem; color: var(--accent-cyan); margin-top: 0.25rem;">
+              Veer Bahadur Singh Purvanchal University, Jaunpur, Uttar Pradesh
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); margin-top: 0.4rem;">
+              Graduated: 2021
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem;">
+            Solid analytical, communication, and problem-solving foundation complemented by rigorous hands-on technical training in Software Testing Life Cycle (STLC), Automation Framework Engineering, and Database Architecture.
+          </p>
+        </div>
+
+        <!-- QA Delivery Principles -->
+        <div class="info-card">
+          <div class="info-card-header">
+            <div class="cat-icon-badge" style="background: rgba(16, 185, 129, 0.15); color: #34d399;">🏆</div>
+            <h3 class="info-card-title">QA Delivery Standards</h3>
+          </div>
+          <div class="highlights-list" style="margin-top: 0;">
+            <div class="highlight-item" style="padding: 0.75rem 1rem;">
+              <span style="color: var(--accent-emerald); font-weight: 700;">01</span>
+              <div>
+                <strong style="color: var(--text-primary); font-size: 0.9rem;">Defect Prevention over Defect Detection</strong>
+                <p style="font-size: 0.825rem; margin-top: 0.1rem;">Early collaboration with developers and BAs during sprint planning to identify edge cases before code is written.</p>
+              </div>
+            </div>
+            <div class="highlight-item" style="padding: 0.75rem 1rem;">
+              <span style="color: var(--accent-emerald); font-weight: 700;">02</span>
+              <div>
+                <strong style="color: var(--text-primary); font-size: 0.9rem;">Flakiness-Free Test Automation</strong>
+                <p style="font-size: 0.825rem; margin-top: 0.1rem;">Relying on smart auto-waiting and dynamic synchronization rather than hardcoded thread sleeps, ensuring 99.8%+ test reliability.</p>
+              </div>
+            </div>
+            <div class="highlight-item" style="padding: 0.75rem 1rem;">
+              <span style="color: var(--accent-emerald); font-weight: 700;">03</span>
+              <div>
+                <strong style="color: var(--text-primary); font-size: 0.9rem;">End-to-End Data Verification</strong>
+                <p style="font-size: 0.825rem; margin-top: 0.1rem;">Validating full transactional integrity across UI fields, REST API responses, and database records.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Contact Section
+       ========================================================================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          Get In Touch
+        </span>
+        <h2 class="section-title">Let's Connect & Collaborate</h2>
+        <p class="section-subtitle">
+          Open to QA Automation Engineer opportunities, framework consulting, and technical discussions.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Cards -->
+        <div class="contact-channels">
+          <!-- Email Card -->
+          <div class="contact-card">
+            <div class="contact-info-block">
+              <div class="contact-icon-box">✉️</div>
+              <div class="contact-text-wrap">
+                <span class="contact-type">Email Address</span>
+                <a href="mailto:ajeet.testingqa@gmail.com" class="contact-value">ajeet.testingqa@gmail.com</a>
+              </div>
+            </div>
+            <button class="copy-btn" onclick="copyToClipboard('ajeet.testingqa@gmail.com', 'Email address')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-card">
+            <div class="contact-info-block">
+              <div class="contact-icon-box">📞</div>
+              <div class="contact-text-wrap">
+                <span class="contact-type">Phone Number</span>
+                <a href="tel:+917054809201" class="contact-value">+91-7054809201</a>
+              </div>
+            </div>
+            <button class="copy-btn" onclick="copyToClipboard('+917054809201', 'Phone number')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Location Card -->
+          <div class="contact-card">
+            <div class="contact-info-block">
+              <div class="contact-icon-box">📍</div>
+              <div class="contact-text-wrap">
+                <span class="contact-type">Current Location</span>
+                <span class="contact-value">Noida, Uttar Pradesh, India</span>
+              </div>
+            </div>
+            <span class="badge badge-status" style="font-size: 0.72rem;">NCR</span>
+          </div>
+
+          <!-- LinkedIn Card -->
+          <div class="contact-card">
+            <div class="contact-info-block">
+              <div class="contact-icon-box">🔗</div>
+              <div class="contact-text-wrap">
+                <span class="contact-type">Professional Network</span>
+                <a href="https://linkedin.com/in/ajeet-yadav-966491353" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  linkedin.com/in/ajeet-yadav-966491353
+                </a>
+              </div>
+            </div>
+            <a href="https://linkedin.com/in/ajeet-yadav-966491353" target="_blank" rel="noopener noreferrer" class="copy-btn">
+              <span>Visit</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Direct Message Form -->
+        <div class="contact-form-card">
+          <div style="display: flex; flex-direction: column; gap: 0.35rem;">
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary);">Send a Message</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">
+              Choose a quick template or write your inquiry to reach out directly to Ajeet.
+            </p>
+          </div>
+
+          <!-- Quick Templates -->
+          <div class="quick-templates">
+            <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Quick Fill:</span>
+            <button type="button" class="template-chip" data-template="Hi Ajeet, I reviewed your QA Automation profile and would like to schedule an introductory discussion regarding an open QA role.">
+              📅 Interview Invitation
+            </button>
+            <button type="button" class="template-chip" data-template="Hi Ajeet, I would like to consult with you on building a Playwright + TypeScript test automation framework for our platform.">
+              ⚡ Automation Consultation
+            </button>
+            <button type="button" class="template-chip" data-template="Hi Ajeet, We have an opening for a Senior QA Automation Engineer with Selenium/Playwright and would like to review your availability.">
+              💼 Job Opportunity
+            </button>
+          </div>
+
+          <form id="contactForm" style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Your Name</label>
+                <input type="text" id="contactName" class="form-control" placeholder="e.g. John Doe" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Your Email</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="john@example.com" required autocomplete="email" inputmode="email">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject" class="form-label">Subject</label>
+              <input type="text" id="contactSubject" class="form-control" placeholder="QA Automation Opportunity" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Message</label>
+              <textarea id="contactMessage" class="form-control" placeholder="Type your message or click a quick template above..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+              <span>Send Message</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Site Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-meta">
+        <div style="font-weight: 700; color: var(--text-primary); font-size: 1.05rem;">
+          Ajeet Yadav — QA Automation Engineer
+        </div>
+        <div class="footer-copy">
+          Selenium • Playwright • Java • TypeScript • API Testing • SQL • 3.8+ Years Exp
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero" class="nav-link">Top ↑</a>
+        <a href="mailto:ajeet.testingqa@gmail.com" class="nav-link">Email</a>
+        <a href="tel:+917054809201" class="nav-link">Call</a>
+        <a href="https://linkedin.com/in/ajeet-yadav-966491353" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/background.js"></script>
+  <script src="assets/js/terminal.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
