@@ -85,14 +85,23 @@
           </svg>
         </button>
 
-        <!-- Download / Print CV -->
-        <button id="printResumeBtn" class="btn btn-secondary btn-sm" title="Print or Save PDF Resume">
+        <!-- Download Resume PDF -->
+        <a href="assets/Ajeet_Yadav_QA_Automation_Engineer_Resume.pdf" download="Ajeet_Yadav_QA_Automation_Engineer_Resume.pdf" class="btn btn-secondary btn-sm download-resume-btn" title="Download Official PDF Resume" target="_blank" rel="noopener noreferrer">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 9V2h12v7"></path>
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download CV</span>
+        </a>
+
+        <!-- Print Resume Button -->
+        <button id="printResumeBtn" class="theme-toggle-btn" title="Print Resume View" aria-label="Print Resume View">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
             <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
             <rect x="6" y="14" width="12" height="8"></rect>
           </svg>
-          <span>Resume PDF</span>
         </button>
 
         <!-- Get In Touch CTA -->
@@ -147,17 +156,19 @@
           </p>
 
           <div class="hero-cta-group">
-            <a href="#experience" class="btn btn-primary">
-              <span>View Experience & Work</span>
+            <a href="assets/Ajeet_Yadav_QA_Automation_Engineer_Resume.pdf" download="Ajeet_Yadav_QA_Automation_Engineer_Resume.pdf" class="btn btn-primary download-resume-btn" target="_blank" rel="noopener noreferrer">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <polyline points="9 18 15 12 9 6"></polyline>
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
+              <span>Download Resume PDF</span>
+            </a>
+            <a href="#experience" class="btn btn-secondary">
+              <span>View Experience</span>
             </a>
             <a href="#repositories" class="btn btn-secondary">
-              <span>GitHub Repositories</span>
-            </a>
-            <a href="#skills" class="btn btn-secondary">
-              <span>Tech Stack</span>
+              <span>GitHub Repos</span>
             </a>
             <a href="#contact" class="btn btn-emerald">
               <span>Get In Touch</span>

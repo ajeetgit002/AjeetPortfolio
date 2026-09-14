@@ -209,12 +209,20 @@
     }, 2800);
   }
 
+  // --- Download Resume PDF Notification ---
+  const downloadResumeBtns = document.querySelectorAll('.download-resume-btn');
+  downloadResumeBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      showToast('Downloading Ajeet Yadav QA Resume (PDF)...');
+    });
+  });
+
   // --- Print / PDF Resume Trigger ---
   const printResumeBtn = document.getElementById('printResumeBtn');
   if (printResumeBtn) {
     printResumeBtn.addEventListener('click', (e) => {
       e.preventDefault();
-      showToast('Preparing clean print view...');
+      showToast('Opening clean printable resume view...');
       setTimeout(() => {
         window.print();
       }, 400);
